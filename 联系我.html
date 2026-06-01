@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>联系我</title>
+		<style type="text/css">
+			body{
+				background-image: url("img/生成横向大自然图片.png");
+				background-repeat:no-repeat;
+				background-size:cover;
+			}
+			.container{
+				width: 1000px;
+				margin: 80px auto;
+				background-color: rgba(255, 255, 255, 0.7);
+				padding: 70px;
+				border-radius: 50px;
+				box-shadow: 0 10px 30px rgba(0,0,0);
+			}
+			h1{
+				text-align: center;
+				font-size: 50px;
+				color:#696969
+			}
+			p{
+				text-align: center;
+			}
+			.yinyan{
+				text-align: center;/*居中*/
+				font-size: 20px;
+				color:#808080;
+				margin-bottom: 30px;
+			}
+			form{
+				width: 100%;
+			}
+			label{
+				font-size: 30px;
+				font-familly:"微软雅黑";
+				display: block;
+				margin-bottom: 10px;
+			}
+			input{
+				width:100%;
+				height: 60px;
+				border-radius:10px;
+				margin-bottom:20px;
+				backgound-color: aliceblue;
+				font-size: 25px;
+				padding: 20px;
+				border: none;/*消除边框线*/
+				outline: none;
+				fonyt-family:"微软雅黑"
+			}
+			textarea{
+				width: 100%;
+				height: 150px;
+				border-radius: 10px;
+				backgound-color: aliceblue;
+				border: none;/*消除边框线*/
+				outline: none;
+				fonyt-family:"微软雅黑"
+			}
+			button{
+				width: 100%;
+				height: 50px;
+				border-radius: 10px;
+				backgound-color: #333;
+				font-size: 30px;
+				border: none;/*消除边框线*/
+				outline: none;
+			}
+			button:hover{
+				background-color: #ff8400;
+			}/*设置悬停效果*/
+			
+		</style>
+		<link href="css/内部样式.css" rel="stylesheet" type="text/css"/>
+	</head>
+	<body>
+		<h1>联系我</h1>
+		<p>
+			如果你对我的作品感兴趣，
+			欢迎通过一下方式与我联系。
+		</p>
+		<hr>
+		
+	<div class="container">
+		<form name="lianxi">
+			<select>
+				<option value="1">第一个选项</option>
+				<option value="2">第二个选项</option>
+				<option value="3">第三个选项</option>
+			</select>
+			<label>姓名</label>
+			<input type="text"placeholder="请输入你的名字"/>
+			<label>密码</label>
+			<input type="password"placeholder="请输入你的密码"/>
+			<label>邮箱</label>
+			<input type="text"placeholder="请输入你的邮箱地址"/>
+			<label>电话</label>
+			<input type="tel"placeholder="请输入你的电话"/>
+			<label>填写内容</label>
+			<textarea cols="100" rows="10" maxlength="50" placeholder="请输入你的留言信息"></textarea>
+			<input type="text"placeholder="请输入"/>
+			<input type="file"/>
+			<button>发送信息</button>
+			<hr>
+			<input type="submit"/>
+			<input type="reset"/>
+		</form>
+		<div class="contact">
+			<p>邮箱：12345@qq.com</p>
+			<p>电话：123-456-789</p>
+			<p>地址：山东省德州市齐河县旅游大道10号山东文化职业学院</p>
+			</div>
+		</div>
+	</body>
+</html>
